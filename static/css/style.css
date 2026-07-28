@@ -1,0 +1,146 @@
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f7f9;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    box-shadow:0px 3px 10px rgba(0,0,0,.2);
+}
+
+.navbar-brand{
+    font-size:25px;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    background:linear-gradient(rgba(0,0,0,.45),
+    rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+
+    background-size:cover;
+    background-position:center;
+
+    height:85vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:22px;
+    margin-bottom:30px;
+
+}
+
+.btn-success{
+
+    padding:12px 35px;
+    border-radius:30px;
+
+}
+
+/* ==========================
+   TARJETAS
+========================== */
+
+.card{
+
+    border:none;
+
+    transition:.4s;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0px 10px 25px rgba(0,0,0,.25);
+
+}
+
+.card img{
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card-body{
+
+    text-align:center;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    margin-top:50px;
+
+    font-size:18px;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.hero{
+
+height:65vh;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+}
